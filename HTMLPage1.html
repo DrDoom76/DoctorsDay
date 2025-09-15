@@ -1,0 +1,123 @@
+﻿<!DOCTYPE html>
+
+<html lang="en" xmlns="http://www.w3.org/1999/xhtml">
+<head>
+    <meta charset="utf-8" />
+    <title></title>
+</head>
+<body>
+
+</body>
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mastering Clear Aligners with Dr. Nicolas Najm</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap" rel="stylesheet">
+    <script src="https://cdn.tailwindcss.com"></script>
+    <style>
+        body {
+            font-family: 'Inter', sans-serif;
+            background-color: #f7f9fc;
+        }
+        .container {
+            max-width: 900px;
+        }
+        .main-content {
+            background-color: #ffffff;
+            border-radius: 1.5rem;
+            box-shadow: 0 10px 25px -3px rgba(0, 0, 0, 0.1), 0 4px 6px -2px rgba(0, 0, 0, 0.05);
+            padding: 2.5rem;
+        }
+        .btn-register {
+            background-color: #007bff;
+            border: 2px solid #007bff;
+            color: white;
+            transition: all 0.3s ease;
+        }
+        .btn-register:hover {
+            background-color: #0056b3;
+            transform: translateY(-2px);
+            box-shadow: 0 4px 10px rgba(0, 0, 0, 0.2);
+        }
+    </style>
+</head>
+<body class="bg-gray-100 flex items-center justify-center min-h-screen p-4">
+
+<div class="container mx-auto main-content">
+    <!-- Header -->
+    <header class="text-center mb-10">
+        <h1 class="text-3xl sm:text-4xl md:text-5xl font-bold text-gray-800 leading-tight">Mastering Clear Aligners for Your Practice</h1>
+        <h2 class="text-xl sm:text-2xl mt-2 text-gray-600">An Exclusive Seminar with Dr. Nicolas Najm</h2>
+    </header>
+
+    <div class="grid md:grid-cols-2 gap-10 items-center">
+        <!-- Image and Speaker Info -->
+        <div class="flex flex-col items-center">
+            <div class="rounded-full overflow-hidden w-40 h-40 border-4 border-gray-300 shadow-lg">
+                <img src="https://placehold.co/400x400/007bff/ffffff?text=Dr.+Najm" alt="Dr. Nicolas Najm" class="w-full h-full object-cover">
+            </div>
+            <div class="text-center mt-6">
+                <h3 class="text-2xl font-semibold text-gray-800">Dr. Nicolas Najm</h3>
+                <p class="text-gray-600 mt-1">Founder & CEO, Bloom Aligner</p>
+                <p class="text-gray-500 mt-1 text-sm">French Orthodontist | University of Paris</p>
+            </div>
+            <div class="mt-4 text-center text-sm text-gray-700 max-w-sm">
+                <p>A former **Invisalign Diamond User** and speaker for **Accusmile**, with over **7,000 clear aligner cases** completed.</p>
+            </div>
+        </div>
+
+        <!-- Seminar Details and Registration -->
+        <div class="space-y-6">
+            <div class="border-l-4 border-blue-500 pl-4">
+                <p class="text-xl font-medium text-gray-700">This is a unique opportunity for Filipino dentists to learn directly from a global expert on the latest clear aligner techniques and practice growth strategies.</p>
+            </div>
+            <ul class="list-none space-y-3 text-gray-600">
+                <li class="flex items-center">
+                    <svg xmlns="http://www.w3.org/2000/svg" class="h-6 w-6 text-blue-500 mr-2" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 12l2 2 4-4m6 2a9 9 0 11-18 0 9 9 0 0118 0z" />
+                    </svg>
+                    <span>Master predictable clear aligner treatment plans.</span>
+                </li>
+                <li class="flex items-center">
+                    <svg xmlns="http://www.w3.org/2000/svg" class="h-6 w-6 text-blue-500 mr-2" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 12l2 2 4-4m6 2a9 9 0 11-18 0 9 9 0 0118 0z" />
+                    </svg>
+                    <span>Handle complex cases with confidence.</span>
+                </li>
+                <li class="flex items-center">
+                    <svg xmlns="http://www.w3.org/2000/svg" class="h-6 w-6 text-blue-500 mr-2" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 12l2 2 4-4m6 2a9 9 0 11-18 0 9 9 0 0118 0z" />
+                    </svg>
+                    <span>Grow your patient base using an innovative system.</span>
+                </li>
+            </ul>
+            
+            <a href="#" id="registerButton" class="block w-full text-center text-white font-bold py-4 px-6 rounded-xl btn-register">
+                Register for the Seminar
+            </a>
+
+            <p class="text-center text-gray-500 text-xs mt-4">Seats are limited. Registration is required to attend.</p>
+        </div>
+    </div>
+</div>
+
+<script>
+    document.getElementById('registerButton').addEventListener('click', function(event) {
+        // Replace with your actual Google Form link
+        const googleFormsLink = "YOUR_GOOGLE_FORMS_LINK_HERE";
+        
+        if (googleFormsLink === "YOUR_GOOGLE_FORMS_LINK_HERE") {
+            alert("Please update the 'googleFormsLink' variable in the code with your actual Google Forms URL to enable registration.");
+            event.preventDefault(); // Prevent the link from being followed
+        } else {
+            window.location.href = googleFormsLink;
+        }
+    });
+</script>
+
+</body>
+</html>
